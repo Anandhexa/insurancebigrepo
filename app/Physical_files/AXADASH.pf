@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXADASH
+     A* DESC : Dashboard Configuration Record
+     A*****************************************************************
+     A          R DASHR
+     A            DASH_ID            15A
+     A            DASH_NAME          30A
+     A            DASH_TYPE          10A
+     A            OWNER              30A
+     A            LAYOUT             50A
+     A            STATUS             10A
+     A            CREATED_DATE       10A
+     A            LAST_MODIFIED      26A

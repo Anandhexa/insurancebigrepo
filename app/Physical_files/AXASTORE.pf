@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXASTORE
+     A* DESC : Storage Record
+     A*****************************************************************
+     A          R STORER
+     A            STORE_ID           15A
+     A            FILE_PATH          256A
+     A            FILE_SIZE          10P 0
+     A            STORE_TYPE         10A
+     A            CREATED_DATE       10A
+     A            STATUS             10A

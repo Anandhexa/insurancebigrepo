@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACERT
+     A* DESC : Certificate Record
+     A*****************************************************************
+     A          R CERTR
+     A            CERT_ID            15A
+     A            POLICY_ID          15A
+     A            HOLDER_NAME        40A
+     A            ISSUE_DATE         10A
+     A            EXP_DATE           10A
+     A            COV_TYPE           10A
+     A            STATUS             10A
+     A            ISSUED_BY          30A

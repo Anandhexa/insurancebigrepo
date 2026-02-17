@@ -1,0 +1,21 @@
+      * NOTIFMGRD - NOTIFICATION MGMT Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R NFMMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'NOTIFICATION MGMT'
+A                                      DSPATR(HI)
+A                                      3  1'Notif ID:'
+A            NFID           15A B 3 15
+A                                      4  1'Notif Type:'
+A            NFTYP          10A B 4 15
+A                                      5  1'Recipient:'
+A            NFRCP          40A B 5 15
+A                                      6  1'Sent Date:'
+A            NFDT           10A O 6 15
+A                                      7  1'Status:'
+A            NFSTS          10A O 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

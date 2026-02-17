@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFINANCE
+     A* DESC : Finance Record
+     A*****************************************************************
+     A          R FINANCER
+     A            FINANCE_ID         15A
+     A            POLICY_ID          15A
+     A            FIN_AMOUNT         14P 2
+     A            INT_RATE           5P 4
+     A            TERM_MONTHS        3P 0
+     A            START_DATE         10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

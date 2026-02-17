@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXACONTACT
+     A* DESC : Contact Master Record
+     A*****************************************************************
+     A          R CONTACTR
+     A            CONTACT_ID         15A
+     A            FIRST_NAME         20A
+     A            LAST_NAME          20A
+     A            COMPANY            40A
+     A            PHONE              15A
+     A            EMAIL              50A
+     A            ADDRESS            100A
+     A            CONT_TYPE          10A
+     A            STATUS             10A

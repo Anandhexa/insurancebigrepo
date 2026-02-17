@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAACCOUNT
+     A* DESC : Account Master Record
+     A*****************************************************************
+     A          R ACCOUNTR
+     A            ACCOUNT_ID         15A
+     A            ACCOUNT_NAME       40A
+     A            ACCOUNT_TYPE       10A
+     A            BALANCE            14P 2
+     A            CURRENCY           3A
+     A            STATUS             10A
+     A            CREATED_DATE       10A
+     A            LAST_MODIFIED      26A

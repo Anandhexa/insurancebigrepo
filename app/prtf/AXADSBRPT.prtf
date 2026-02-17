@@ -1,0 +1,39 @@
+A*****************************************************************
+A* FILE : AXADSBRPT
+A* DESC : Disbursement Report
+A*****************************************************************
+A          R RPTHEADER
+A                                      SKIPA
+A            RPTTITLE      80A  O  1  1
+A            RPTDATE       10A  O  1 90
+A                                      SPACEA(1)
+A*****************************************************************
+A          R COLHEADER
+A                                      SPACEA(1)
+A            COL1HDR       18A  O  4  1
+A            COL2HDR       18A  O  4 21
+A            COL3HDR       18A  O  4 41
+A            COL4HDR       18A  O  4 61
+A            COL5HDR       18A  O  4 81
+A                                  5  1'---------------------------------------------'
+A                                      SPACEA(1)
+A*****************************************************************
+A          R DETAIL
+A                                      SPACEA(1)
+A            DISBID         15A O 11  1
+A            DISBAMT        14P2 O 11 21
+A            DISBDATE       10A O 11 41
+A            DISBTYPE       10A O 11 61
+A            PAYEE          40A O 12  1
+
+A*****************************************************************
+A          R SUBTOTAL
+A                                      SPACEA(1)
+A            STLABEL       30A  O 15  1
+A            STVALUE      14P2  O 15 35
+A*****************************************************************
+A          R RPTFOOTER
+A                                      SPACEA(2)
+A            TOTALRECS      6P0 O 18  1
+A            ENDMSG        60A  O 18 10
+A                                 20  1'*** END OF REPORT ***'

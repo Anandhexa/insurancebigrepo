@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASALVAGE
+     A* DESC : Salvage Record
+     A*****************************************************************
+     A          R SALVAGER
+     A            SALVAGE_ID         15A
+     A            CLAIM_ID           15A
+     A            SALVAGE_AMT        14P 2
+     A            SALVAGE_DATE       10A
+     A            SALVAGE_TYPE       10A
+     A            VENDOR             30A
+     A            STATUS             10A

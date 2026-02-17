@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAOCC
+     A* DESC : Occurrence Record
+     A*****************************************************************
+     A          R OCCR
+     A            OCC_ID             15A
+     A            OCC_DATE           10A
+     A            OCC_TYPE           10A
+     A            DESCRIPTION        200A
+     A            LOCATION           100A
+     A            EST_LOSS           14P 2
+     A            STATUS             10A
+     A            CREATED_DATE       10A

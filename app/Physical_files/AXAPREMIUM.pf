@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPREMIUM
+     A* DESC : Premium Record
+     A*****************************************************************
+     A          R PREMIUMR
+     A            PREMIUM_ID         15A
+     A            POLICY_ID          15A
+     A            BASE_PREMIUM       14P 2
+     A            ADJ_PREMIUM        14P 2
+     A            FINAL_PREMIUM      14P 2
+     A            CALC_DATE          10A
+     A            STATUS             10A
+     A            PERIOD             10A

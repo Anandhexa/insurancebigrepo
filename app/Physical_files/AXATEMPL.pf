@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXATEMPL
+     A* DESC : Template Record
+     A*****************************************************************
+     A          R TEMPLR
+     A            TEMPL_ID           15A
+     A            TEMPL_NAME         30A
+     A            TEMPL_TYPE         10A
+     A            CATEGORY           10A
+     A            CONTENT            4096A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

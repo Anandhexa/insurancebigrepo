@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFEED
+     A* DESC : Data Feed Record
+     A*****************************************************************
+     A          R FEEDR
+     A            FEED_ID            15A
+     A            CARRIER_ID         10A
+     A            FEED_TYPE          10A
+     A            REC_COUNT          6P 0
+     A            FEED_DATE          10A
+     A            FILE_PATH          256A
+     A            STATUS             10A
+     A            PROCESSED_DATE     10A

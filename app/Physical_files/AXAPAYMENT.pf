@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPAYMENT
+     A* DESC : Payment Record
+     A*****************************************************************
+     A          R PAYMENTR
+     A            PAYMENT_ID         15A
+     A            ENTITY_ID          15A
+     A            PAY_AMOUNT         14P 2
+     A            PAY_DATE           10A
+     A            PAY_METHOD         10A
+     A            CHECK_NO           15A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

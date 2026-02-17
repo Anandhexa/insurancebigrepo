@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAINSPECT
+     A* DESC : Inspection Record
+     A*****************************************************************
+     A          R INSPECTR
+     A            INSPECT_ID         15A
+     A            POLICY_ID          15A
+     A            INSPECT_DATE       10A
+     A            INSPECTOR          30A
+     A            LOCATION           100A
+     A            FINDINGS           200A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

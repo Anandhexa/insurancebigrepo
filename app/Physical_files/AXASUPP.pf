@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASUPP
+     A* DESC : Supplemental Record
+     A*****************************************************************
+     A          R SUPPR
+     A            SUPP_ID            15A
+     A            CLAIM_ID           15A
+     A            SUPP_AMOUNT        14P 2
+     A            SUPP_DATE          10A
+     A            SUPP_TYPE          10A
+     A            DESCRIPTION        100A
+     A            STATUS             10A

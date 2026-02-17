@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXALOSS
+     A* DESC : Loss Record
+     A*****************************************************************
+     A          R LOSSR
+     A            LOSS_ID            15A
+     A            POLICY_ID          15A
+     A            LOSS_AMOUNT        14P 2
+     A            LOSS_DATE          10A
+     A            LOSS_TYPE          10A
+     A            DESCRIPTION        100A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

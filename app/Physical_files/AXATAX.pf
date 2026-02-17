@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXATAX
+     A* DESC : Tax Record
+     A*****************************************************************
+     A          R TAXR
+     A            TAX_ID             15A
+     A            POLICY_ID          15A
+     A            TAX_RATE           5P 4
+     A            TAX_AMOUNT         12P 2
+     A            TAX_TYPE           10A
+     A            TAX_STATE          2A
+     A            TAX_DATE           10A
+     A            STATUS             10A

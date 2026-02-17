@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAALLOC
+     A* DESC : Allocation Record
+     A*****************************************************************
+     A          R ALLOCR
+     A            ALLOC_ID           15A
+     A            CLAIM_ID           15A
+     A            LAYER_ID           10A
+     A            ALLOC_AMOUNT       14P 2
+     A            ALLOC_PCT          5P 2
+     A            ALLOC_DATE         10A
+     A            STATUS             10A
+     A            CREATED_BY         30A

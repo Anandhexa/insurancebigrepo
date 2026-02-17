@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAGL
+     A* DESC : General Ledger Record
+     A*****************************************************************
+     A          R GLR
+     A            ENTRY_ID           15A
+     A            ACCT_CODE          10A
+     A            DEBIT_AMT          14P 2
+     A            CREDIT_AMT         14P 2
+     A            ENTRY_DATE         10A
+     A            DESCRIPTION        50A
+     A            PERIOD             10A
+     A            STATUS             10A

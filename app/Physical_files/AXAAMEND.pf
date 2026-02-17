@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXAAMEND
+     A* DESC : Amendment Record
+     A*****************************************************************
+     A          R AMENDR
+     A            AMEND_ID           15A
+     A            POLICY_ID          15A
+     A            AMEND_TYPE         10A
+     A            EFF_DATE           10A
+     A            DESCRIPTION        100A
+     A            PREMIUM_CHG        14P 2
+     A            STATUS             10A
+     A            APPROVED_BY        30A
+     A            CREATED_DATE       10A

@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXANOTE
+     A* DESC : Note Record
+     A*****************************************************************
+     A          R NOTER
+     A            NOTE_ID            15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            NOTE_DATE          10A
+     A            NOTE_TEXT          500A
+     A            AUTHOR             30A
+     A            NOTE_TYPE          10A
+     A            STATUS             10A

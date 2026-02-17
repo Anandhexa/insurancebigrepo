@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAANNUITY
+     A* DESC : Annuity Master Record
+     A*****************************************************************
+     A          R ANNUITYR
+     A            ANNUITY_ID         15A
+     A            POLICY_ID          15A
+     A            ANNUITY_AMT        14P 2
+     A            PAY_FREQ           10A
+     A            START_DATE         10A
+     A            END_DATE           10A
+     A            STATUS             10A
+     A            BENEFICIARY        40A

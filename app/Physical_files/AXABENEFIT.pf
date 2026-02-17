@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABENEFIT
+     A* DESC : Benefit Record
+     A*****************************************************************
+     A          R BENEFITR
+     A            BENEFIT_ID         15A
+     A            POLICY_ID          15A
+     A            BENEFIT_TYPE       10A
+     A            BENEFIT_AMT        14P 2
+     A            COV_TYPE           10A
+     A            EFF_DATE           10A
+     A            STATUS             10A
+     A            DESCRIPTION        100A

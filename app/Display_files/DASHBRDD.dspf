@@ -1,0 +1,21 @@
+      * DASHBRDD - EXECUTIVE DASHBOARD Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R DSHMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'EXECUTIVE DASHBOARD'
+A                                      DSPATR(HI)
+A                                      3  1'Dashboard ID:'
+A            DSHID          15A B 3 15
+A                                      4  1'Metric Type:'
+A            DSHMET         10A B 4 15
+A                                      5  1'Period:'
+A            DSHPRD         10A B 5 15
+A                                      6  1'Value:'
+A            DSHVAL         12P 2O 6 15
+A                                      7  1'Target:'
+A            DSHTGT         12P 2O 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

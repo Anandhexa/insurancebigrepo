@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAQUEUE
+     A* DESC : Queue Record
+     A*****************************************************************
+     A          R QUEUER
+     A            QUEUE_ID           15A
+     A            QUEUE_NAME         30A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            PRIORITY           5A
+     A            QUEUE_DATE         10A
+     A            STATUS             10A
+     A            ASSIGNED_TO        30A

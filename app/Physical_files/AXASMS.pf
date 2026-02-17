@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASMS
+     A* DESC : SMS Record
+     A*****************************************************************
+     A          R SMSR
+     A            SMS_ID             15A
+     A            PHONE_NO           15A
+     A            MESSAGE            200A
+     A            SENT_DATE          10A
+     A            SENT_TIME          8A
+     A            STATUS             10A
+     A            TEMPLATE_ID        15A

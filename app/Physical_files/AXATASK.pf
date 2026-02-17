@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXATASK
+     A* DESC : Task Record
+     A*****************************************************************
+     A          R TASKR
+     A            TASK_ID            15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            ASSIGNEE           30A
+     A            DUE_DATE           10A
+     A            PRIORITY           5A
+     A            DESCRIPTION        100A
+     A            STATUS             10A

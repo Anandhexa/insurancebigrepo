@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARATE
+     A* DESC : Rate Table Record
+     A*****************************************************************
+     A          R RATER
+     A            RATE_ID            15A
+     A            PRODUCT_ID         15A
+     A            RATE_TABLE         15A
+     A            BASE_RATE          8P 4
+     A            EFF_DATE           10A
+     A            EXP_DATE           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

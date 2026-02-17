@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAADJLOG
+     A* DESC : Adjustment Log Record
+     A*****************************************************************
+     A          R ADJLOGR
+     A            ADJ_ID             15A
+     A            ENTITY_ID          15A
+     A            ADJ_TYPE           10A
+     A            ADJ_AMOUNT         14P 2
+     A            ADJ_REASON         50A
+     A            ADJ_DATE           10A
+     A            ADJ_USER           30A
+     A            APPROVED_BY        30A

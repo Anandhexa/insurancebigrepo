@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXANOTIF
+     A* DESC : Notification Record
+     A*****************************************************************
+     A          R NOTIFR
+     A            NOTIF_ID           15A
+     A            ENTITY_ID          15A
+     A            NOTIF_TYPE         10A
+     A            RECIPIENT          50A
+     A            SENT_DATE          10A
+     A            MESSAGE            200A
+     A            STATUS             10A
+     A            CHANNEL            10A

@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXASETTLE
+     A* DESC : Settlement Record
+     A*****************************************************************
+     A          R SETTLER
+     A            SETTLE_ID          15A
+     A            CLAIM_ID           15A
+     A            SETTLE_AMT         14P 2
+     A            SETTLE_DATE        10A
+     A            SETTLE_TYPE        10A
+     A            APPROVER           30A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

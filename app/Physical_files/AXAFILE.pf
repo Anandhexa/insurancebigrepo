@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFILE
+     A* DESC : File Record
+     A*****************************************************************
+     A          R FILER
+     A            FILE_ID            15A
+     A            FILE_NAME          50A
+     A            FILE_PATH          256A
+     A            FILE_SIZE          10P 0
+     A            FILE_TYPE          10A
+     A            UPLOAD_DATE        10A
+     A            UPLOADED_BY        30A
+     A            STATUS             10A

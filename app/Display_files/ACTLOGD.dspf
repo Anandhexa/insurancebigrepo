@@ -1,0 +1,21 @@
+      * ACTLOGD - ACTIVITY LOG Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R ACTMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'ACTIVITY LOG'
+A                                      DSPATR(HI)
+A                                      3  1'Log ID:'
+A            LOGID          15A B 3 15
+A                                      4  1'Activity Type:'
+A            ACTTYP         20A B 4 15
+A                                      5  1'User ID:'
+A            USRID          10A B 5 15
+A                                      6  1'Log Date:'
+A            LOGDT          10A B 6 15
+A                                      7  1'Description:'
+A            ACTDSC         50A B 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXASESSION
+     A* DESC : Session Record
+     A*****************************************************************
+     A          R SESSIONR
+     A            SESSION_ID         30A
+     A            USER_ID            10A
+     A            LOGIN_TIME         14A
+     A            LOGOUT_TIME        14A
+     A            IP_ADDRESS         15A
+     A            STATUS             10A

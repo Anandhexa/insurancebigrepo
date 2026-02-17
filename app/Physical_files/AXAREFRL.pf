@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXAREFRL
+     A* DESC : Referral Record
+     A*****************************************************************
+     A          R REFRLR
+     A            REFRL_ID           15A
+     A            ENTITY_ID          15A
+     A            REFRL_TO           30A
+     A            REFRL_DATE         10A
+     A            REASON             100A
+     A            STATUS             10A
+     A            CREATED_BY         30A

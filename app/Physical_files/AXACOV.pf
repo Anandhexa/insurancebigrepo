@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACOV
+     A* DESC : Coverage Record
+     A*****************************************************************
+     A          R COVR
+     A            COV_ID             15A
+     A            POLICY_ID          15A
+     A            COV_TYPE           10A
+     A            COV_LIMIT          14P 2
+     A            DEDUCTIBLE         12P 2
+     A            COV_PREMIUM        14P 2
+     A            EFF_DATE           10A
+     A            STATUS             10A

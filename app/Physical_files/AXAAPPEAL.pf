@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAAPPEAL
+     A* DESC : Appeal Record
+     A*****************************************************************
+     A          R APPEALR
+     A            APPEAL_ID          15A
+     A            CLAIM_ID           15A
+     A            APPEAL_DATE        10A
+     A            APPEAL_REASON      100A
+     A            REVIEWER           30A
+     A            DECISION           10A
+     A            DECISION_DATE      10A
+     A            STATUS             10A

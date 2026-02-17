@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXALIAB
+     A* DESC : Liability Record
+     A*****************************************************************
+     A          R LIABR
+     A            LIAB_ID            15A
+     A            POLICY_ID          15A
+     A            LIAB_AMOUNT        14P 2
+     A            LIAB_TYPE          10A
+     A            CALC_DATE          10A
+     A            STATUS             10A
+     A            DESCRIPTION        50A

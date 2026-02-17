@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABORD
+     A* DESC : Bordereau Record
+     A*****************************************************************
+     A          R BORDR
+     A            BORD_ID            15A
+     A            CARRIER_ID         10A
+     A            PERIOD             10A
+     A            PREM_AMOUNT        14P 2
+     A            CLM_AMOUNT         14P 2
+     A            REC_COUNT          6P 0
+     A            STATUS             10A
+     A            GEN_DATE           10A

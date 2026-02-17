@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAAGREE
+     A* DESC : Agreement Master Record
+     A*****************************************************************
+     A          R AGREER
+     A            AGREE_ID           15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            AGREE_TYPE         10A
+     A            EFF_DATE           10A
+     A            EXP_DATE           10A
+     A            STATUS             10A
+     A            TERMS              200A

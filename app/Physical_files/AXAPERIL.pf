@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXAPERIL
+     A* DESC : Peril Record
+     A*****************************************************************
+     A          R PERILR
+     A            PERIL_ID           15A
+     A            PERIL_CODE         10A
+     A            PERIL_DESC         30A
+     A            CATEGORY           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

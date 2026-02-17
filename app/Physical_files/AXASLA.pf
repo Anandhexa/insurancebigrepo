@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASLA
+     A* DESC : SLA Record
+     A*****************************************************************
+     A          R SLAR
+     A            SLA_ID             15A
+     A            SLA_NAME           30A
+     A            SLA_HOURS          5P 0
+     A            ENTITY_TYPE        10A
+     A            BREACHED           1A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

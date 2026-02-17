@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXALINK
+     A* DESC : Link Record
+     A*****************************************************************
+     A          R LINKR
+     A            LINK_ID            15A
+     A            ENTITY_ID1         15A
+     A            ENTITY_ID2         15A
+     A            LINK_TYPE          10A
+     A            LINK_DATE          10A
+     A            STATUS             10A
+     A            CREATED_BY         30A

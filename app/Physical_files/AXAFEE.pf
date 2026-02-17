@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFEE
+     A* DESC : Fee Record
+     A*****************************************************************
+     A          R FEER
+     A            FEE_ID             15A
+     A            ENTITY_ID          15A
+     A            FEE_TYPE           10A
+     A            FEE_AMOUNT         12P 2
+     A            FEE_DATE           10A
+     A            STATUS             10A
+     A            DESCRIPTION        50A
+     A            CREATED_BY         30A

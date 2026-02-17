@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAREVIEW
+     A* DESC : Review Record
+     A*****************************************************************
+     A          R REVIEWR
+     A            REVIEW_ID          15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            REVIEW_DATE        10A
+     A            REVIEWER           30A
+     A            FINDINGS           200A
+     A            STATUS             10A
+     A            DECISION           10A

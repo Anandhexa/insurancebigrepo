@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFNOL
+     A* DESC : First Notice of Loss Record
+     A*****************************************************************
+     A          R FNOLR
+     A            FNOL_ID            15A
+     A            CLAIM_ID           15A
+     A            REPORT_DATE        10A
+     A            REPORTER           30A
+     A            PHONE              15A
+     A            LOSS_DESC          200A
+     A            LOSS_DATE          10A
+     A            STATUS             10A

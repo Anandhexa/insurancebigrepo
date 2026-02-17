@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASIGN
+     A* DESC : Signature Record
+     A*****************************************************************
+     A          R SIGNR
+     A            SIGN_ID            15A
+     A            DOC_ID             15A
+     A            SIGNER_ID          15A
+     A            SIGN_DATE          10A
+     A            SIGN_TYPE          10A
+     A            STATUS             10A
+     A            IP_ADDRESS         15A

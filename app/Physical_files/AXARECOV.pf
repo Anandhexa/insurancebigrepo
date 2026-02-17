@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARECOV
+     A* DESC : Recovery Record
+     A*****************************************************************
+     A          R RECOVR
+     A            RECOV_ID           15A
+     A            CLAIM_ID           15A
+     A            RECOV_AMOUNT       14P 2
+     A            RECOV_DATE         10A
+     A            RECOV_TYPE         10A
+     A            RECOV_SOURCE       30A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

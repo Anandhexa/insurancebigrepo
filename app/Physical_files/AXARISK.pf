@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARISK
+     A* DESC : Risk Record
+     A*****************************************************************
+     A          R RISKR
+     A            RISK_ID            15A
+     A            ENTITY_ID          15A
+     A            RISK_SCORE         5P 2
+     A            RISK_CLASS         10A
+     A            ASSESS_DATE        10A
+     A            ASSESSOR           30A
+     A            STATUS             10A
+     A            DESCRIPTION        100A

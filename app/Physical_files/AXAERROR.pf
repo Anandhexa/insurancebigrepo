@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAERROR
+     A* DESC : Error Log Record
+     A*****************************************************************
+     A          R ERRORR
+     A            ERROR_ID           15A
+     A            PROGRAM            10A
+     A            ERROR_CODE         10A
+     A            ERROR_MSG          200A
+     A            ERROR_DATE         10A
+     A            ERROR_TIME         8A
+     A            USER_ID            10A
+     A            SEVERITY           5A

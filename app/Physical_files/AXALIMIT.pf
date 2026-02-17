@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXALIMIT
+     A* DESC : Limit Record
+     A*****************************************************************
+     A          R LIMITR
+     A            LIMIT_ID           15A
+     A            POLICY_ID          15A
+     A            LIMIT_TYPE         10A
+     A            LIMIT_AMT          14P 2
+     A            EFF_DATE           10A
+     A            EXP_DATE           10A
+     A            STATUS             10A
+     A            DESCRIPTION        50A

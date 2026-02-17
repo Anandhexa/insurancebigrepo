@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAESCALAT
+     A* DESC : Escalation Record
+     A*****************************************************************
+     A          R ESCALATR
+     A            ESC_ID             15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            ESC_LEVEL          2P 0
+     A            ESC_DATE           10A
+     A            ESC_REASON         100A
+     A            ASSIGNED_TO        30A
+     A            STATUS             10A

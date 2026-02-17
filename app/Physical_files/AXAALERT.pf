@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXAALERT
+     A* DESC : Alert Master Record
+     A*****************************************************************
+     A          R ALERTR
+     A            ALERT_ID           15A
+     A            ALERT_TYPE         10A
+     A            SEVERITY           5A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            MESSAGE            100A
+     A            ALERT_DATE         10A
+     A            STATUS             10A
+     A            ASSIGNED_TO        30A

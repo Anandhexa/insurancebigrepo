@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXAMAP
+     A* DESC : Mapping Record
+     A*****************************************************************
+     A          R MAPR
+     A            MAP_ID             15A
+     A            SRC_FIELD          30A
+     A            DST_FIELD          30A
+     A            MAP_TYPE           10A
+     A            TRANSFORM          50A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

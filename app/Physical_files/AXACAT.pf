@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACAT
+     A* DESC : Catastrophe Record
+     A*****************************************************************
+     A          R CATR
+     A            CAT_ID             15A
+     A            EVENT_TYPE         20A
+     A            EVENT_DATE         10A
+     A            REGION             20A
+     A            EST_LOSS           14P 2
+     A            ACT_LOSS           14P 2
+     A            STATUS             10A
+     A            DESCRIPTION        200A

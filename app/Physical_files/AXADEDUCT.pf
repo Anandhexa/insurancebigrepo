@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXADEDUCT
+     A* DESC : Deductible Record
+     A*****************************************************************
+     A          R DEDUCTR
+     A            DEDUCT_ID          15A
+     A            POLICY_ID          15A
+     A            DEDUCT_TYPE        10A
+     A            DEDUCT_AMT         14P 2
+     A            APPLIED            1A
+     A            APPLY_DATE         10A
+     A            STATUS             10A
+     A            DESCRIPTION        50A

@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABILLING
+     A* DESC : Billing Record
+     A*****************************************************************
+     A          R BILLINGR
+     A            BILL_ID            15A
+     A            POLICY_ID          15A
+     A            BILL_AMOUNT        14P 2
+     A            DUE_DATE           10A
+     A            BILL_DATE          10A
+     A            STATUS             10A
+     A            PAY_METHOD         10A
+     A            INVOICE_NO         15A

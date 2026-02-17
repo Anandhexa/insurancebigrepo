@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAINSTALL
+     A* DESC : Installment Record
+     A*****************************************************************
+     A          R INSTALLR
+     A            INSTALL_ID         15A
+     A            POLICY_ID          15A
+     A            INSTALL_NO         3P 0
+     A            INSTALL_AMT        14P 2
+     A            DUE_DATE           10A
+     A            PAID_DATE          10A
+     A            STATUS             10A
+     A            PAY_METHOD         10A

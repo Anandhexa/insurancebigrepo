@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACOMPL
+     A* DESC : Compliance Record
+     A*****************************************************************
+     A          R COMPLR
+     A            COMPL_ID           15A
+     A            ENTITY_ID          15A
+     A            REGULATION         20A
+     A            CHECK_DATE         10A
+     A            COMPLIANT          1A
+     A            FINDINGS           200A
+     A            REVIEWER           30A
+     A            STATUS             10A

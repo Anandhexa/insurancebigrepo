@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXAACTLOG
+     A* DESC : Activity Log Record
+     A*****************************************************************
+     A          R ACTLOGR
+     A            LOG_ID             15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            ACTION             20A
+     A            ACTION_DATE        10A
+     A            ACTION_TIME        8A
+     A            USER_ID            10A
+     A            DESCRIPTION        100A
+     A            IP_ADDRESS         15A

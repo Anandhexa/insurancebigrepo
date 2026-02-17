@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASURPLUS
+     A* DESC : Surplus Lines Record
+     A*****************************************************************
+     A          R SURPLUSR
+     A            SURPLUS_ID         15A
+     A            POLICY_ID          15A
+     A            SURPLUS_AMT        14P 2
+     A            STATE              2A
+     A            TAX_AMT            12P 2
+     A            FILING_DATE        10A
+     A            STATUS             10A

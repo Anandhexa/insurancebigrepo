@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXATERR
+     A* DESC : Territory Record
+     A*****************************************************************
+     A          R TERRR
+     A            TERR_ID            10A
+     A            TERR_NAME          30A
+     A            REGION_ID          10A
+     A            MANAGER            30A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

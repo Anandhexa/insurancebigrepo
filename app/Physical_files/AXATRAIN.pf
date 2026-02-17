@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXATRAIN
+     A* DESC : Training Record
+     A*****************************************************************
+     A          R TRAINR
+     A            TRAIN_ID           15A
+     A            COURSE_ID          15A
+     A            COURSE_NAME        30A
+     A            ENTITY_ID          15A
+     A            COMPL_DATE         10A
+     A            SCORE              5P 2
+     A            STATUS             10A

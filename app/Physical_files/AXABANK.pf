@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABANK
+     A* DESC : Bank Account Record
+     A*****************************************************************
+     A          R BANKR
+     A            BANK_ID            15A
+     A            BANK_NAME          40A
+     A            ACCOUNT_NO         20A
+     A            ROUTING_NO         10A
+     A            ACCOUNT_TYPE       10A
+     A            CURRENCY           3A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

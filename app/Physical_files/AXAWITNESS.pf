@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXAWITNESS
+     A* DESC : Witness Record
+     A*****************************************************************
+     A          R WITNESSR
+     A            WITNESS_ID         15A
+     A            CLAIM_ID           15A
+     A            WIT_NAME           40A
+     A            PHONE              15A
+     A            ADDRESS            100A
+     A            STATEMENT          500A
+     A            STATUS             10A

@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAADJTASK
+     A* DESC : Adjuster Task Record
+     A*****************************************************************
+     A          R ADJTASKR
+     A            TASK_ID            15A
+     A            ADJUSTER_ID        10A
+     A            CLAIM_ID           15A
+     A            TASK_TYPE          10A
+     A            PRIORITY           5A
+     A            DUE_DATE           10A
+     A            STATUS             10A
+     A            DESCRIPTION        100A

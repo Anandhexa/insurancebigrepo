@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACANCEL
+     A* DESC : Cancellation Record
+     A*****************************************************************
+     A          R CANCELR
+     A            CANCEL_ID          15A
+     A            POLICY_ID          15A
+     A            CANCEL_DATE        10A
+     A            EFF_DATE           10A
+     A            REASON             50A
+     A            REFUND_AMT         14P 2
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

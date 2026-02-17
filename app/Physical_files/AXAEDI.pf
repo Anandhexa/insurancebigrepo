@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAEDI
+     A* DESC : EDI Transaction Record
+     A*****************************************************************
+     A          R EDIR
+     A            EDI_ID             15A
+     A            MSG_TYPE           10A
+     A            CARRIER_ID         10A
+     A            TRANS_DATE         10A
+     A            TRANS_TIME         8A
+     A            MSG_CONTENT        4096A
+     A            STATUS             10A
+     A            ERROR_MSG          200A

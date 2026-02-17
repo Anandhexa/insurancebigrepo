@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXASTATE
+     A* DESC : State Record
+     A*****************************************************************
+     A          R STATER
+     A            STATE_CODE         2A
+     A            STATE_NAME         30A
+     A            TAX_RATE           5P 4
+     A            SURPLUS_TAX        5P 4
+     A            FILING_FEE         12P 2
+     A            STATUS             10A

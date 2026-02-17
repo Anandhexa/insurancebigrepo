@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAUNDW
+     A* DESC : Underwriting Record
+     A*****************************************************************
+     A          R UNDWR
+     A            UNDW_ID            15A
+     A            SUBM_ID            15A
+     A            UNDW_SCORE         5P 2
+     A            DECISION           10A
+     A            UNDW_DATE          10A
+     A            UNDERWRITER        30A
+     A            COMMENTS           200A
+     A            STATUS             10A

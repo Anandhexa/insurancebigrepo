@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXACONFIG
+     A* DESC : Configuration Record
+     A*****************************************************************
+     A          R CONFIGR
+     A            CONFIG_KEY         30A
+     A            CONFIG_VALUE       100A
+     A            CONFIG_TYPE        10A
+     A            DESCRIPTION        50A
+     A            UPD_DATE           10A
+     A            UPD_USER           30A
+     A            STATUS             10A

@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFAC
+     A* DESC : Facultative Record
+     A*****************************************************************
+     A          R FACR
+     A            FAC_ID             15A
+     A            POLICY_ID          15A
+     A            REINSURER          30A
+     A            CESSION_PCT        5P 2
+     A            FAC_PREMIUM        14P 2
+     A            EFF_DATE           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

@@ -1,0 +1,11 @@
+     A*****************************************************************
+     A* FILE : AXAXREF
+     A* DESC : Cross Reference Record
+     A*****************************************************************
+     A          R XREFR
+     A            XREF_ID            15A
+     A            ENTITY_ID1         15A
+     A            ENTITY_ID2         15A
+     A            XREF_TYPE          10A
+     A            XREF_DATE          10A
+     A            STATUS             10A

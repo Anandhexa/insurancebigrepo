@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXATREATY
+     A* DESC : Treaty Record
+     A*****************************************************************
+     A          R TREATYR
+     A            TREATY_ID          15A
+     A            TREATY_NAME        30A
+     A            REINSURER          30A
+     A            CESSION_PCT        5P 2
+     A            EFF_DATE           10A
+     A            EXP_DATE           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

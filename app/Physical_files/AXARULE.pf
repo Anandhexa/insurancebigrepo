@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARULE
+     A* DESC : Rule Record
+     A*****************************************************************
+     A          R RULER
+     A            RULE_ID            15A
+     A            RULE_NAME          30A
+     A            RULE_TYPE          10A
+     A            CONDITION          200A
+     A            ACTION             100A
+     A            PRIORITY           3P 0
+     A            STATUS             10A
+     A            EFF_DATE           10A

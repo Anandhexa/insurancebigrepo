@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABINDER
+     A* DESC : Binder Record
+     A*****************************************************************
+     A          R BINDERR
+     A            BINDER_ID          15A
+     A            POLICY_ID          15A
+     A            QUOTE_ID           15A
+     A            BIND_DATE          10A
+     A            EXP_DATE           10A
+     A            PREMIUM            14P 2
+     A            STATUS             10A
+     A            ISSUED_BY          30A

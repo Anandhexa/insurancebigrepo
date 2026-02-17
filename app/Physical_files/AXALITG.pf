@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXALITG
+     A* DESC : Litigation Record
+     A*****************************************************************
+     A          R LITGR
+     A            LITG_ID            15A
+     A            CLAIM_ID           15A
+     A            CASE_NO            20A
+     A            ATTORNEY           30A
+     A            FILED_DATE         10A
+     A            COURT              30A
+     A            STATUS             10A
+     A            LAST_MODIFIED      26A

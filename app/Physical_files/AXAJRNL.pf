@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAJRNL
+     A* DESC : Journal Record
+     A*****************************************************************
+     A          R JRNLR
+     A            JRNL_ID            15A
+     A            ENTRY_DATE         10A
+     A            AMOUNT             14P 2
+     A            DESCRIPTION        50A
+     A            ACCT_CODE          10A
+     A            JRNL_TYPE          10A
+     A            STATUS             10A
+     A            CREATED_BY         30A

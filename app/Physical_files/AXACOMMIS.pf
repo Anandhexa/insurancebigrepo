@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACOMMIS
+     A* DESC : Commission Record
+     A*****************************************************************
+     A          R COMMISR
+     A            COMM_ID            15A
+     A            AGENT_ID           10A
+     A            POLICY_ID          15A
+     A            COMM_RATE          5P 2
+     A            COMM_AMOUNT        12P 2
+     A            PAY_DATE           10A
+     A            STATUS             10A
+     A            PERIOD             10A

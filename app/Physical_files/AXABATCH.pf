@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXABATCH
+     A* DESC : Batch Processing Record
+     A*****************************************************************
+     A          R BATCHR
+     A            BATCH_ID           15A
+     A            BATCH_TYPE         10A
+     A            START_TIME         14A
+     A            END_TIME           14A
+     A            REC_COUNT          6P 0
+     A            ERR_COUNT          5P 0
+     A            STATUS             10A
+     A            RUN_BY             30A

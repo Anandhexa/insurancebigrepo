@@ -1,0 +1,21 @@
+      * BROKPRFD - BROKER PERFORMANCE Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R BKPMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'BROKER PERFORMANCE'
+A                                      DSPATR(HI)
+A                                      3  1'Broker ID:'
+A            BRKID          10A B 3 15
+A                                      4  1'GWP:'
+A            BKGWP          12P 2O 4 15
+A                                      5  1'Loss Ratio:'
+A            BKLSR          5P 2O 5 15
+A                                      6  1'Policy Count:'
+A            BKPCNT         6P 0O 6 15
+A                                      7  1'Status:'
+A            BKSTS          10A O 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

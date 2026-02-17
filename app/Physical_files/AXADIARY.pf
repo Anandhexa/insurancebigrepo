@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXADIARY
+     A* DESC : Diary Record
+     A*****************************************************************
+     A          R DIARYR
+     A            DIARY_ID           15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            DUE_DATE           10A
+     A            ASSIGNEE           30A
+     A            DESCRIPTION        100A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

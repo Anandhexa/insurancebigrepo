@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAWORKFL
+     A* DESC : Workflow Record
+     A*****************************************************************
+     A          R WORKFLR
+     A            WORKFL_ID          15A
+     A            WORKFL_NAME        30A
+     A            STEP_ID            10A
+     A            STEP_ORDER         3P 0
+     A            STEP_STATUS        10A
+     A            ASSIGNEE           30A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

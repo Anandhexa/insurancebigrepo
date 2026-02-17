@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAENDORSE
+     A* DESC : Endorsement Record
+     A*****************************************************************
+     A          R ENDORSER
+     A            ENDORSE_ID         15A
+     A            POLICY_ID          15A
+     A            ENDORSE_TYPE       10A
+     A            EFF_DATE           10A
+     A            PREMIUM_CHG        14P 2
+     A            DESCRIPTION        100A
+     A            STATUS             10A
+     A            APPROVED_BY        30A

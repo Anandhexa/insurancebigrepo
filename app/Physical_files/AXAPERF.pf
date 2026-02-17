@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPERF
+     A* DESC : Performance Record
+     A*****************************************************************
+     A          R PERFR
+     A            PERF_ID            15A
+     A            ENTITY_ID          15A
+     A            PERF_SCORE         5P 2
+     A            EVAL_DATE          10A
+     A            EVALUATOR          30A
+     A            RANK               5P 0
+     A            PERIOD             10A
+     A            STATUS             10A

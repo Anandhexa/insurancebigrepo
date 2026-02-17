@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAJOB
+     A* DESC : Job Schedule Record
+     A*****************************************************************
+     A          R JOBR
+     A            JOB_ID             15A
+     A            JOB_NAME           30A
+     A            JOB_TYPE           10A
+     A            FREQUENCY          10A
+     A            LAST_RUN           14A
+     A            NEXT_RUN           14A
+     A            STATUS             10A
+     A            RUN_BY             30A

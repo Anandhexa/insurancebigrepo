@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAZIPCODE
+     A* DESC : Zip Code Record
+     A*****************************************************************
+     A          R ZIPCODER
+     A            ZIP_CODE           10A
+     A            CITY               30A
+     A            STATE              2A
+     A            COUNTY             30A
+     A            COUNTRY            3A
+     A            LATITUDE           9P 6
+     A            LONGITUDE          10P 6
+     A            STATUS             10A

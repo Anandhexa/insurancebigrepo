@@ -1,0 +1,113 @@
+**FREE
+/*********************************************************************/
+/* Program : DOCCLASS
+/* Purpose : Document Classification Processing
+/* Source  : Mainframe CICS COBOL migration
+/*********************************************************************/
+
+ctl-opt dftactgrp(*no)
+        actgrp('INSURANCE')
+        option(*nodebugio : *srcstmt);
+
+/*-------------------------------------------------------------------*/
+/* Files                                                             */
+/*-------------------------------------------------------------------*/
+dcl-f AXADOC usage(*update) keyed;
+dcl-f AXARULE usage(*input)  keyed;
+dcl-f DOCCLASSDSPF workstn;
+
+/*-------------------------------------------------------------------*/
+/* Copybooks                                                         */
+/*-------------------------------------------------------------------*/
+ /copy QRPGLESRC,DOCCLASS
+
+/*-------------------------------------------------------------------*/
+/* Working Storage                                                   */
+/*-------------------------------------------------------------------*/
+dcl-s wsDocId char(15);
+dcl-s wsClassCode char(10);
+dcl-s wsConfidence packed(5:2) inz(0);
+dcl-s wsResponse int(10) inz(0);
+
+/*-------------------------------------------------------------------*/
+/* Main Processing                                                   */
+/*-------------------------------------------------------------------*/
+dou *inlr;
+
+   exfmt DOCCLASSMAP;
+
+   select;
+      when *in03;
+           processRequest();
+
+      when *in05;
+           searchRecords();
+
+      when *in12;
+           *inlr = *on;
+
+      other;
+           exfmt DOCCLASSMAP;
+   endsl;
+
+enddo;
+
+*inlr = *on;
+return;
+
+/*-------------------------------------------------------------------*/
+/* Procedures                                                        */
+/*-------------------------------------------------------------------*/
+dcl-proc processRequest;
+
+   validateInput();
+   readData();
+   updateRecords();
+   sendMap();
+
+end-proc;
+
+/*-------------------------------------------------------------------*/
+dcl-proc validateInput;
+
+   wsResponse = 0;
+
+end-proc;
+
+/*-------------------------------------------------------------------*/
+dcl-proc readData;
+
+   chain wsResponse AXADOC;
+   if not %found(AXADOC);
+      wsResponse = -1;
+   endif;
+
+end-proc;
+
+/*-------------------------------------------------------------------*/
+dcl-proc updateRecords;
+
+   if wsResponse >= 0;
+      update AXADOC;
+   endif;
+
+end-proc;
+
+/*-------------------------------------------------------------------*/
+dcl-proc searchRecords;
+
+   setll *loval AXARULE;
+   read AXARULE;
+
+   dow not %eof(AXARULE);
+      read AXARULE;
+   enddo;
+
+end-proc;
+
+/*-------------------------------------------------------------------*/
+dcl-proc sendMap;
+
+   exfmt DOCCLASSMAP;
+
+end-proc;

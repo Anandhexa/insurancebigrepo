@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAFRAUD
+     A* DESC : Fraud Detection Record
+     A*****************************************************************
+     A          R FRAUDR
+     A            FRAUD_ID           15A
+     A            CLAIM_ID           15A
+     A            FRAUD_SCORE        5P 2
+     A            ALERT_LEVEL        5A
+     A            DETECT_DATE        10A
+     A            INDICATORS         200A
+     A            STATUS             10A
+     A            INVESTIGATOR       30A

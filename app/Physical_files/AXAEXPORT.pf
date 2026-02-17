@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAEXPORT
+     A* DESC : Export Record
+     A*****************************************************************
+     A          R EXPORTR
+     A            EXPORT_ID          15A
+     A            EXPORT_TYPE        10A
+     A            FORMAT             10A
+     A            REC_COUNT          6P 0
+     A            FILE_PATH          256A
+     A            EXPORT_DATE        10A
+     A            STATUS             10A
+     A            EXPORTED_BY        30A

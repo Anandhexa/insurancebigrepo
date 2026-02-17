@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAARCHIV
+     A* DESC : Archive Record
+     A*****************************************************************
+     A          R ARCHIVR
+     A            ARCHIVE_ID         15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            ARCHIVE_DATE       10A
+     A            RETAIN_YEARS       3P 0
+     A            ARCHIVE_PATH       256A
+     A            STATUS             10A
+     A            ARCHIVED_BY        30A

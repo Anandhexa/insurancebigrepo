@@ -1,0 +1,21 @@
+      * IBNRCALCD - IBNR CALCULATION Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R IBNMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'IBNR CALCULATION'
+A                                      DSPATR(HI)
+A                                      3  1'Calc ID:'
+A            IBNID          15A B 3 15
+A                                      4  1'IBNR Amount:'
+A            IBNAMT         12P 2O 4 15
+A                                      5  1'Calc Date:'
+A            IBNDT          10A O 5 15
+A                                      6  1'Method:'
+A            IBNMTH         10A B 6 15
+A                                      7  1'Confidence:'
+A            IBNCNF         5P 2O 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

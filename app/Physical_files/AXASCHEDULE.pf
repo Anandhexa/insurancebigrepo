@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASCHEDULE
+     A* DESC : Schedule Record
+     A*****************************************************************
+     A          R SCHEDULER
+     A            SCHED_ID           15A
+     A            ENTITY_ID          15A
+     A            FREQUENCY          10A
+     A            NEXT_RUN           14A
+     A            LAST_RUN           14A
+     A            STATUS             10A
+     A            CREATED_BY         30A

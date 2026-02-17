@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXADIAG
+     A* DESC : Diagnostic Record
+     A*****************************************************************
+     A          R DIAGR
+     A            DIAG_ID            15A
+     A            CLAIM_ID           15A
+     A            DIAG_CODE          10A
+     A            DIAG_DESC          50A
+     A            DIAG_DATE          10A
+     A            PROVIDER           40A
+     A            STATUS             10A

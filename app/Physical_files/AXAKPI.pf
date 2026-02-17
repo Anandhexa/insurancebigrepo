@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAKPI
+     A* DESC : KPI Record
+     A*****************************************************************
+     A          R KPIR
+     A            KPI_ID             15A
+     A            KPI_NAME           30A
+     A            KPI_VALUE          12P 2
+     A            TARGET             12P 2
+     A            CALC_DATE          10A
+     A            PERIOD             10A
+     A            STATUS             10A
+     A            CATEGORY           10A

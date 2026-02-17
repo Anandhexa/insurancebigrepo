@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARENEW
+     A* DESC : Renewal Record
+     A*****************************************************************
+     A          R RENEWR
+     A            RENEW_ID           15A
+     A            POLICY_ID          15A
+     A            OLD_PREMIUM        14P 2
+     A            NEW_PREMIUM        14P 2
+     A            RENEW_DATE         10A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A
+     A            CREATED_DATE       10A

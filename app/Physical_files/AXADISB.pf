@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXADISB
+     A* DESC : Disbursement Record
+     A*****************************************************************
+     A          R DISBR
+     A            DISB_ID            15A
+     A            ENTITY_ID          15A
+     A            DISB_AMOUNT        14P 2
+     A            DISB_DATE          10A
+     A            DISB_TYPE          10A
+     A            PAYEE              40A
+     A            CHECK_NO           15A
+     A            STATUS             10A

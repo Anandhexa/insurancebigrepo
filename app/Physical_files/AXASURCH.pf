@@ -1,0 +1,12 @@
+     A*****************************************************************
+     A* FILE : AXASURCH
+     A* DESC : Surcharge Record
+     A*****************************************************************
+     A          R SURCHR
+     A            SURCH_ID           15A
+     A            POLICY_ID          15A
+     A            SURCH_AMT          14P 2
+     A            SURCH_TYPE         10A
+     A            SURCH_DATE         10A
+     A            REASON             50A
+     A            STATUS             10A

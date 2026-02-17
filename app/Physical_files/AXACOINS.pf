@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACOINS
+     A* DESC : Coinsurance Record
+     A*****************************************************************
+     A          R COINSR
+     A            COINS_ID           15A
+     A            POLICY_ID          15A
+     A            LEAD_CARRIER       30A
+     A            COINS_SHARE        5P 2
+     A            COINS_AMOUNT       14P 2
+     A            EFF_DATE           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

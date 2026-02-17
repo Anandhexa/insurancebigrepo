@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXACALL
+     A* DESC : Call Record
+     A*****************************************************************
+     A          R CALLR
+     A            CALL_ID            15A
+     A            CONTACT_ID         15A
+     A            CALL_DATE          10A
+     A            CALL_TIME          8A
+     A            DURATION           5P 0
+     A            CALL_TYPE          10A
+     A            OUTCOME            20A
+     A            NOTES              200A
+     A            AGENT_ID           10A

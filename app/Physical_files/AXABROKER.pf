@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXABROKER
+     A* DESC : Broker Master Record
+     A*****************************************************************
+     A          R BROKERR
+     A            BROKER_ID          10A
+     A            BROKER_NAME        40A
+     A            COMPANY            40A
+     A            LICENSE_NO         15A
+     A            REGION             20A
+     A            STATUS             10A
+     A            PHONE              15A
+     A            EMAIL              50A
+     A            CREATED_DATE       10A

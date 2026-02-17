@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARESERV
+     A* DESC : Reserve Record
+     A*****************************************************************
+     A          R RESERVR
+     A            RESERV_ID          15A
+     A            CLAIM_ID           15A
+     A            RESERVE_AMT        14P 2
+     A            RESERVE_TYPE       10A
+     A            RESERVE_DATE       10A
+     A            ADJUSTER           30A
+     A            STATUS             10A
+     A            LAST_MODIFIED      26A

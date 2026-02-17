@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXALAPSE
+     A* DESC : Lapse Record
+     A*****************************************************************
+     A          R LAPSER
+     A            LAPSE_ID           15A
+     A            POLICY_ID          15A
+     A            LAPSE_DATE         10A
+     A            GRACE_DAYS         3P 0
+     A            REASON             50A
+     A            REINSTATE_DATE     10A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

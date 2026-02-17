@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAIBNR
+     A* DESC : IBNR Record
+     A*****************************************************************
+     A          R IBNRR
+     A            CALC_ID            15A
+     A            IBNR_AMOUNT        14P 2
+     A            CALC_DATE          10A
+     A            CALC_METHOD        10A
+     A            CONF_LEVEL         5P 2
+     A            PERIOD             10A
+     A            STATUS             10A
+     A            CALC_BY            30A

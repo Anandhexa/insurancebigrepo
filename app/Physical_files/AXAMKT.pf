@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAMKT
+     A* DESC : Marketing Record
+     A*****************************************************************
+     A          R MKTR
+     A            MKT_ID             15A
+     A            CAMPAIGN_NAME      30A
+     A            START_DATE         10A
+     A            END_DATE           10A
+     A            BUDGET             14P 2
+     A            LEAD_COUNT         6P 0
+     A            STATUS             10A
+     A            CREATED_BY         30A

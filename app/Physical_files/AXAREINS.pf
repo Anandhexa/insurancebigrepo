@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAREINS
+     A* DESC : Reinsurance Record
+     A*****************************************************************
+     A          R REINSR
+     A            REINS_ID           15A
+     A            TREATY_ID          15A
+     A            POLICY_ID          15A
+     A            CESSION_PCT        5P 2
+     A            CEDED_PREMIUM      14P 2
+     A            EFF_DATE           10A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

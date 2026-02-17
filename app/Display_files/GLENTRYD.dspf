@@ -1,0 +1,21 @@
+      * GLENTRYD - GENERAL LEDGER Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R GLEMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'GENERAL LEDGER'
+A                                      DSPATR(HI)
+A                                      3  1'Entry ID:'
+A            GLEID          15A B 3 15
+A                                      4  1'Acct Code:'
+A            GLACD          10A B 4 15
+A                                      5  1'Debit:'
+A            GLDBT          12P 2B 5 15
+A                                      6  1'Credit:'
+A            GLCRD          12P 2B 6 15
+A                                      7  1'Date:'
+A            GLEDT          10A B 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'

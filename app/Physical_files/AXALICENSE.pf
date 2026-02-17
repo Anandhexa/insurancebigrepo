@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXALICENSE
+     A* DESC : License Record
+     A*****************************************************************
+     A          R LICENSER
+     A            LICENSE_ID         15A
+     A            ENTITY_ID          15A
+     A            LICENSE_NO         15A
+     A            LICENSE_TYPE       10A
+     A            STATE              2A
+     A            ISSUE_DATE         10A
+     A            EXP_DATE           10A
+     A            STATUS             10A

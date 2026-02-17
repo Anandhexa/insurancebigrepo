@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAMEDPAY
+     A* DESC : Medical Payment Record
+     A*****************************************************************
+     A          R MEDPAYR
+     A            MEDPAY_ID          15A
+     A            CLAIM_ID           15A
+     A            PROVIDER           40A
+     A            MED_AMOUNT         14P 2
+     A            SERVICE_DATE       10A
+     A            DIAG_CODE          10A
+     A            STATUS             10A
+     A            PAY_DATE           10A

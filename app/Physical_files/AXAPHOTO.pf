@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPHOTO
+     A* DESC : Photo Record
+     A*****************************************************************
+     A          R PHOTOR
+     A            PHOTO_ID           15A
+     A            ENTITY_ID          15A
+     A            FILE_PATH          256A
+     A            FILE_SIZE          10P 0
+     A            UPLOAD_DATE        10A
+     A            UPLOADED_BY        30A
+     A            DESCRIPTION        50A
+     A            STATUS             10A

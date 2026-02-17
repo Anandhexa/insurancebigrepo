@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPROSPECT
+     A* DESC : Prospect Record
+     A*****************************************************************
+     A          R PROSPECTR
+     A            PROSPECT_ID        15A
+     A            PROSPECT_NAME      40A
+     A            SOURCE             20A
+     A            LEAD_DATE          10A
+     A            PHONE              15A
+     A            EMAIL              50A
+     A            STATUS             10A
+     A            ASSIGNED_TO        30A

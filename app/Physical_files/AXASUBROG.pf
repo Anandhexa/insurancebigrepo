@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXASUBROG
+     A* DESC : Subrogation Record
+     A*****************************************************************
+     A          R SUBROGR
+     A            SUBROG_ID          15A
+     A            CLAIM_ID           15A
+     A            SUBROG_AMT         14P 2
+     A            SUBROG_DATE        10A
+     A            SUBROG_PCT         5P 2
+     A            STATUS             10A
+     A            ATTORNEY           30A
+     A            CREATED_DATE       10A

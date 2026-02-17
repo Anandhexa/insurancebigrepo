@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAOBLG
+     A* DESC : Obligation Record
+     A*****************************************************************
+     A          R OBLGR
+     A            OBLG_ID            15A
+     A            POLICY_ID          15A
+     A            OBLG_TYPE          10A
+     A            OBLG_AMOUNT        14P 2
+     A            DUE_DATE           10A
+     A            STATUS             10A
+     A            DESCRIPTION        50A
+     A            CREATED_DATE       10A

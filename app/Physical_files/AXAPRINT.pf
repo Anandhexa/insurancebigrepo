@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAPRINT
+     A* DESC : Print Record
+     A*****************************************************************
+     A          R PRINTR
+     A            PRINT_ID           15A
+     A            ENTITY_ID          15A
+     A            PRINT_TYPE         10A
+     A            PRINT_DATE         10A
+     A            COPIES             3P 0
+     A            PRINTER            30A
+     A            STATUS             10A
+     A            PRINTED_BY         30A

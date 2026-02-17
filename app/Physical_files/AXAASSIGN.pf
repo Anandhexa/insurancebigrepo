@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAASSIGN
+     A* DESC : Assignment Record
+     A*****************************************************************
+     A          R ASSIGNR
+     A            ASSIGN_ID          15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            ASSIGNEE           30A
+     A            ASSIGN_DATE        10A
+     A            DUE_DATE           10A
+     A            STATUS             10A
+     A            ASSIGNED_BY        30A

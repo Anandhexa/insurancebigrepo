@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAEXPIRE
+     A* DESC : Expiration Record
+     A*****************************************************************
+     A          R EXPIRER
+     A            EXPIRE_ID          15A
+     A            POLICY_ID          15A
+     A            EXP_DATE           10A
+     A            NOTIFY_DATE        10A
+     A            NOTIFY_SENT        1A
+     A            RENEW_FLAG         1A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

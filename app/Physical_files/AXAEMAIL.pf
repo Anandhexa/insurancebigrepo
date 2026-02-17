@@ -1,0 +1,14 @@
+     A*****************************************************************
+     A* FILE : AXAEMAIL
+     A* DESC : Email Record
+     A*****************************************************************
+     A          R EMAILR
+     A            EMAIL_ID           15A
+     A            RECIPIENT          50A
+     A            SENDER             50A
+     A            SUBJECT            100A
+     A            BODY               4096A
+     A            SENT_DATE          10A
+     A            SENT_TIME          8A
+     A            STATUS             10A
+     A            TEMPLATE_ID        15A

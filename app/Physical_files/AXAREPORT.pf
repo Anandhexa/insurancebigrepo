@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAREPORT
+     A* DESC : Report Record
+     A*****************************************************************
+     A          R REPORTR
+     A            REPORT_ID          15A
+     A            REPORT_NAME        30A
+     A            REPORT_TYPE        10A
+     A            GEN_DATE           10A
+     A            PERIOD             10A
+     A            FORMAT             10A
+     A            STATUS             10A
+     A            GENERATED_BY       30A

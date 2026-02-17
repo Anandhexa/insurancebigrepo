@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAEVAL
+     A* DESC : Evaluation Record
+     A*****************************************************************
+     A          R EVALR
+     A            EVAL_ID            15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            EVAL_AMOUNT        14P 2
+     A            EVAL_DATE          10A
+     A            EVAL_METHOD        10A
+     A            EVALUATOR          30A
+     A            STATUS             10A

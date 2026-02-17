@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAINVEST
+     A* DESC : Investigation Record
+     A*****************************************************************
+     A          R INVESTR
+     A            INVEST_ID          15A
+     A            CLAIM_ID           15A
+     A            INVEST_DATE        10A
+     A            INVESTIGATOR       30A
+     A            FINDINGS           200A
+     A            CONCLUSION         50A
+     A            STATUS             10A
+     A            CLOSE_DATE         10A

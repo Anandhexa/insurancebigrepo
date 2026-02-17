@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXAAPPROV
+     A* DESC : Approval Record
+     A*****************************************************************
+     A          R APPROVR
+     A            APPROVAL_ID        15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            APPROVER           30A
+     A            DECISION           10A
+     A            DECISION_DATE      10A
+     A            COMMENTS           100A
+     A            LEVEL              2P 0

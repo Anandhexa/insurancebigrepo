@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXARIDER
+     A* DESC : Rider Record
+     A*****************************************************************
+     A          R RIDERR
+     A            RIDER_ID           15A
+     A            POLICY_ID          15A
+     A            RIDER_TYPE         10A
+     A            RIDER_PREMIUM      14P 2
+     A            EFF_DATE           10A
+     A            DESCRIPTION        50A
+     A            STATUS             10A
+     A            CREATED_DATE       10A

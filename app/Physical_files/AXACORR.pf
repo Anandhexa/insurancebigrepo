@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXACORR
+     A* DESC : Correspondence Record
+     A*****************************************************************
+     A          R CORRR
+     A            CORR_ID            15A
+     A            ENTITY_ID          15A
+     A            ENTITY_TYPE        10A
+     A            CORR_TYPE          10A
+     A            TEMPLATE_ID        15A
+     A            SENT_DATE          10A
+     A            RECIPIENT          50A
+     A            STATUS             10A

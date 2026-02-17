@@ -1,0 +1,13 @@
+     A*****************************************************************
+     A* FILE : AXADATA
+     A* DESC : Data Record
+     A*****************************************************************
+     A          R DATAR
+     A            DATA_ID            15A
+     A            DATA_TYPE          10A
+     A            SOURCE             20A
+     A            QUAL_SCORE         5P 2
+     A            REC_COUNT          6P 0
+     A            IMPORT_DATE        10A
+     A            STATUS             10A
+     A            PROCESSED_BY       30A

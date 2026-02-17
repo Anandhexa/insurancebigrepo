@@ -1,0 +1,21 @@
+      * CLMSETTLD - CLAIM SETTLEMENT Display File
+A                                      DSPSIZ(24 80 *DS3)
+A                                      INDARA
+A          R CSTMP                   CF01(01)
+A                                      CF02(02)
+A                                      CA03(03)
+A                                      CF12(12)
+A                                      1 30'CLAIM SETTLEMENT'
+A                                      DSPATR(HI)
+A                                      3  1'Claim ID:'
+A            CLMID          15A B 3 15
+A                                      4  1'Settle Amt:'
+A            STAMT          12P 2B 4 15
+A                                      5  1'Settle Date:'
+A            STDT           10A B 5 15
+A                                      6  1'Settle Type:'
+A            STTYP          10A B 6 15
+A                                      7  1'Status:'
+A            STSTS          10A O 7 15
+
+A                                     16  1'PF1=Process PF2=Search PF3=Return PF12=Refresh'
